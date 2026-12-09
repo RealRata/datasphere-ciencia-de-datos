@@ -52,8 +52,7 @@ solo pueda consultar y modificar sus propios registros.
 1. Crea un proyecto Supabase propio.
 2. Abre **SQL Editor**, pega el contenido de `supabase/schema.sql` y ejecútalo.
 3. Copia `.env.example` a `.env.local` para desarrollo local.
-4. Completa `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY` con la URL
-   y la clave pública/anon de tu proyecto.
+4. Completa `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` (o, si tu proyecto usa el formato anterior, `NEXT_PUBLIC_SUPABASE_ANON_KEY`) con la URL y la clave pública de tu proyecto.
 5. En Vercel, añade esas dos variables en **Project Settings → Environment Variables**
    para Production, Preview y Development, y vuelve a desplegar.
 
