@@ -163,6 +163,7 @@ export default function HomePage() {
 
   return (
     <main className="min-h-screen md:flex">
+      <button type="button" onClick={() => document.getElementById("auth-panel")?.scrollIntoView({ behavior: "smooth", block: "center" })} className="fixed bottom-5 right-5 z-50 rounded-full border border-[#8af0c7] bg-[#68e0b2] px-5 py-3 text-sm font-extrabold text-[#0b1110] shadow-2xl shadow-black/50 hover:bg-[#8af0c7]">{userEmail ? "Mi cuenta" : "Iniciar sesión"}</button>
       <aside className={`${menuOpen ? "fixed inset-0 z-30 flex" : "hidden"} md:sticky md:top-0 md:flex md:h-screen md:w-64 md:flex-col border-r border-line bg-[#0d1513] p-5`}>
         <div className="mb-10 flex items-center justify-between"><div className="flex items-center gap-3"><div className="grid h-10 w-10 place-items-center rounded-xl bg-mint text-ink"><Activity size={22}/></div><div><p className="text-lg font-bold tracking-tight">DataSphere</p><p className="text-xs muted">Ciencia de Datos</p></div></div><button className="md:hidden muted" onClick={() => setMenuOpen(false)} aria-label="Cerrar menú"><X/></button></div>
         <p className="mb-3 px-3 text-[10px] font-bold uppercase tracking-[.2em] muted">Espacio de trabajo</p>
