@@ -39,3 +39,24 @@ Pendiente para siguientes etapas:
 4. Construir herramientas estadísticas y visualizaciones interactivas.
 5. Añadir ejercicios, proyectos guiados y módulos de Machine Learning.
 6. Configurar despliegue en Vercel y variables de entorno.
+
+
+## Persistencia con Supabase
+
+La estructura inicial de persistencia está en `supabase/schema.sql`. Incluye perfiles,
+progreso de lecciones y proyectos, con Row Level Security (RLS) para que cada cuenta
+solo pueda consultar y modificar sus propios registros.
+
+### Configuración
+
+1. Crea un proyecto Supabase propio.
+2. Abre **SQL Editor**, pega el contenido de `supabase/schema.sql` y ejecútalo.
+3. Copia `.env.example` a `.env.local` para desarrollo local.
+4. Completa `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY` con la URL
+   y la clave pública/anon de tu proyecto.
+5. En Vercel, añade esas dos variables en **Project Settings → Environment Variables**
+   para Production, Preview y Development, y vuelve a desplegar.
+
+No uses la clave `service_role` en el navegador ni la publiques en el repositorio.
+Hasta completar la configuración y la integración de autenticación, la persistencia
+no está activa en la interfaz.
