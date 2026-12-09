@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #0b1110;
+  color: #e8f0ed;
+  font-family: Arial, Helvetica, sans-serif;
+}
+::selection { background: rgba(104,224,178,.25); color: #fff; }
+.panel {
+  background: linear-gradient(145deg, rgba(20,33,29,.96), rgba(15,24,22,.96));
+  border: 1px solid #24332f;
+  border-radius: 18px;
+}
+.muted { color: #91a49d; }
